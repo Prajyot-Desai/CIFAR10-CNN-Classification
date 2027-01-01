@@ -1,12 +1,12 @@
 # CIFAR-10 Image Classification using CNN
 
-A deep learning project that uses a **Convolutional Neural Network (CNN)** built with PyTorch to classify images from the CIFAR-10 dataset into 10 different categories.
+A deep learning project that implements a Convolutional Neural Network (CNN) using PyTorch to classify images from the CIFAR-10 dataset into 10 different categories.
 
-## 📌 Project Overview
+## Project Overview
 
-The CIFAR-10 dataset contains 60,000 colour images belonging to 10 classes. The objective is to train a CNN that can identify these objects from their images.
+The CIFAR-10 dataset consists of 60,000 colour images belonging to 10 different classes. The objective is to train a CNN model to recognize and classify these objects.
 
-## 📂 Dataset
+## Dataset
 
 - **Dataset:** CIFAR-10
 - **Training images:** 50,000
@@ -15,18 +15,17 @@ The CIFAR-10 dataset contains 60,000 colour images belonging to 10 classes. The 
 - **Colour channels:** RGB
 - **Number of classes:** 10
 
-Classes:
-`Airplane`, `Automobile`, `Bird`, `Cat`, `Deer`, `Dog`, `Frog`, `Horse`, `Ship`, `Truck`
+Classes: Airplane, Automobile, Bird, Cat, Deer, Dog, Frog, Horse, Ship and Truck.
 
-The original training dataset was split into:
+The original training dataset was divided into:
 - 45,000 training images
 - 5,000 validation images
 
-The separate 10,000-image test dataset was used for final evaluation.
+The separate test dataset containing 10,000 images was used for final evaluation.
 
-## 🧠 Model Architecture
+## Model Architecture
 
-The CNN consists of three convolutional blocks followed by fully connected layers.
+The CNN consists of three convolutional layers followed by fully connected layers.
 
 | Layer | Configuration |
 |---|---|
@@ -43,7 +42,7 @@ The CNN consists of three convolutional blocks followed by fully connected layer
 | ReLU | Activation |
 | Output Layer | 256 → 10 |
 
-## ⚙️ Technologies Used
+## Technologies Used
 
 - Python
 - PyTorch
@@ -52,67 +51,72 @@ The CNN consists of three convolutional blocks followed by fully connected layer
 - Matplotlib
 - Jupyter Notebook
 
-## 🚀 Project Workflow
+## Implementation
 
 1. Load the CIFAR-10 dataset.
 2. Convert images into tensors and normalize them.
 3. Split the training dataset into training and validation sets.
 4. Build the CNN architecture.
-5. Train the model over 10 epochs.
-6. Evaluate validation loss after every epoch.
-7. Plot training and validation loss.
-8. Evaluate the trained model on the test dataset.
+5. Train the model for 10 epochs.
+6. Calculate validation loss after each epoch.
+7. Visualize training and validation loss.
+8. Evaluate the model using the test dataset.
 
-## 📊 Results
+## Results
 
 | Metric | Result |
 |---|---:|
-| Epochs | 10 |
+| Training Epochs | 10 |
 | Test Accuracy | **74.73%** |
 
-### Training and Validation
+### Training and Validation Loss
 
-The training loss generally decreased during training. However, validation loss reached its lowest value around the second epoch and increased afterwards, suggesting that the model experienced **overfitting**.
+The graph below compares training loss and validation loss across 10 epochs.
 
-## 📁 Repository Structure
+![Training and Validation Loss](training_validation_loss.png)
+
+The training loss generally decreased, while validation loss started increasing after reaching its lowest value around epoch 2. This indicates that the model may have experienced overfitting.
+
+## Repository Structure
 
 ```text
 CIFAR10-CNN-Classification/
 │
 ├── CNN_for_CIFAR10.ipynb
+├── training_validation_loss.png
 ├── README.md
 └── .gitignore
 ```
 
-## ▶️ How to Run
+## How to Run
 
-1. Clone this repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/Prajyot-Desai/CIFAR10-CNN-Classification.git
 ```
 
-2. Navigate into the project directory:
+Navigate to the project directory:
 
 ```bash
 cd CIFAR10-CNN-Classification
 ```
 
-3. Install the required libraries:
+Install the required libraries:
 
 ```bash
 pip install torch torchvision matplotlib numpy jupyter
 ```
 
-4. Open the notebook:
+Launch Jupyter Notebook:
 
 ```bash
 jupyter notebook CNN_for_CIFAR10.ipynb
 ```
 
-5. Run the notebook cells to train and evaluate the model.
+Run the notebook cells to train and evaluate the model.
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 - Understanding CNN architecture and convolutional layers.
 - Working with image datasets using PyTorch.
@@ -121,6 +125,6 @@ jupyter notebook CNN_for_CIFAR10.ipynb
 - Monitoring loss and identifying overfitting.
 - Evaluating a classification model using test accuracy.
 
----
+## Author
 
-**Built as a hands-on deep learning project while learning CNNs and PyTorch.**
+Prajyot Desai
